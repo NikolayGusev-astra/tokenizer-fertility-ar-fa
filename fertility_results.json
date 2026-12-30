@@ -1,0 +1,299 @@
+[
+ {
+  "tokenizer": "gpt2",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.234,
+   "chars_per_token": 4.905,
+   "tokens_per_sentence": 97.59,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 6.026,
+   "chars_per_token": 0.992,
+   "tokens_per_sentence": 428.18,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 4.409
+  },
+  "pes": {
+   "tokens_per_word": 6.072,
+   "chars_per_token": 0.876,
+   "tokens_per_sentence": 516.23,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 5.321
+  }
+ },
+ {
+  "tokenizer": "cl100k_base (GPT-3.5/GPT-4)",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.238,
+   "chars_per_token": 4.891,
+   "tokens_per_sentence": 97.88,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 4.187,
+   "chars_per_token": 1.428,
+   "tokens_per_sentence": 297.47,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 3.055
+  },
+  "pes": {
+   "tokens_per_word": 3.77,
+   "chars_per_token": 1.411,
+   "tokens_per_sentence": 320.54,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 3.295
+  }
+ },
+ {
+  "tokenizer": "o200k_base (GPT-4o)",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.225,
+   "chars_per_token": 4.94,
+   "tokens_per_sentence": 96.89,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 1.882,
+   "chars_per_token": 3.175,
+   "tokens_per_sentence": 133.75,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.386
+  },
+  "pes": {
+   "tokens_per_word": 1.738,
+   "chars_per_token": 3.06,
+   "tokens_per_sentence": 147.79,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.532
+  }
+ },
+ {
+  "tokenizer": "Qwen2.5-7B",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.259,
+   "chars_per_token": 4.807,
+   "tokens_per_sentence": 99.58,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.288,
+   "chars_per_token": 2.613,
+   "tokens_per_sentence": 162.55,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.639
+  },
+  "pes": {
+   "tokens_per_word": 3.041,
+   "chars_per_token": 1.749,
+   "tokens_per_sentence": 258.53,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 2.615
+  }
+ },
+ {
+  "tokenizer": "Qwen3-8B",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.259,
+   "chars_per_token": 4.807,
+   "tokens_per_sentence": 99.58,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.288,
+   "chars_per_token": 2.613,
+   "tokens_per_sentence": 162.55,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.639
+  },
+  "pes": {
+   "tokens_per_word": 3.041,
+   "chars_per_token": 1.749,
+   "tokens_per_sentence": 258.53,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 2.615
+  }
+ },
+ {
+  "tokenizer": "Llama-3.1-8B",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.237,
+   "chars_per_token": 4.893,
+   "tokens_per_sentence": 97.84,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.284,
+   "chars_per_token": 2.618,
+   "tokens_per_sentence": 162.25,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.666
+  },
+  "pes": {
+   "tokens_per_word": 1.746,
+   "chars_per_token": 3.047,
+   "tokens_per_sentence": 148.43,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.524
+  }
+ },
+ {
+  "tokenizer": "Gemma-2-9B",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.237,
+   "chars_per_token": 4.892,
+   "tokens_per_sentence": 97.85,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.059,
+   "chars_per_token": 2.903,
+   "tokens_per_sentence": 146.32,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.502
+  },
+  "pes": {
+   "tokens_per_word": 1.665,
+   "chars_per_token": 3.195,
+   "tokens_per_sentence": 141.58,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.453
+  }
+ },
+ {
+  "tokenizer": "Mistral-7B-v0.1",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.373,
+   "chars_per_token": 4.409,
+   "tokens_per_sentence": 108.58,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 5.301,
+   "chars_per_token": 1.128,
+   "tokens_per_sentence": 376.64,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 3.493
+  },
+  "pes": {
+   "tokens_per_word": 5.152,
+   "chars_per_token": 1.033,
+   "tokens_per_sentence": 438.04,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 4.07
+  }
+ },
+ {
+  "tokenizer": "Fanar-1-9B",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.272,
+   "chars_per_token": 4.759,
+   "tokens_per_sentence": 100.59,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.06,
+   "chars_per_token": 2.902,
+   "tokens_per_sentence": 146.35,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.462
+  },
+  "pes": {
+   "tokens_per_word": 1.962,
+   "chars_per_token": 2.711,
+   "tokens_per_sentence": 166.82,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.667
+  }
+ },
+ {
+  "tokenizer": "Gemma-3-12B (unsloth mirror)",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.24,
+   "chars_per_token": 4.882,
+   "tokens_per_sentence": 98.06,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.025,
+   "chars_per_token": 2.953,
+   "tokens_per_sentence": 143.84,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.474
+  },
+  "pes": {
+   "tokens_per_word": 1.673,
+   "chars_per_token": 3.18,
+   "tokens_per_sentence": 142.24,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.457
+  }
+ },
+ {
+  "tokenizer": "Gemma-3-4B (unsloth mirror)",
+  "n": 900,
+  "eng": {
+   "tokens_per_word": 1.24,
+   "chars_per_token": 4.882,
+   "tokens_per_sentence": 98.06,
+   "words_per_sentence": 79.07,
+   "chars_per_sentence": 478.69
+  },
+  "arb": {
+   "tokens_per_word": 2.025,
+   "chars_per_token": 2.953,
+   "tokens_per_sentence": 143.84,
+   "words_per_sentence": 71.05,
+   "chars_per_sentence": 424.71,
+   "premium_vs_eng_per_sentence": 1.474
+  },
+  "pes": {
+   "tokens_per_word": 1.673,
+   "chars_per_token": 3.18,
+   "tokens_per_sentence": 142.24,
+   "words_per_sentence": 85.02,
+   "chars_per_sentence": 452.28,
+   "premium_vs_eng_per_sentence": 1.457
+  }
+ }
+]
